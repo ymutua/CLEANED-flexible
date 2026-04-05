@@ -1,0 +1,24 @@
+livetype_code,livetype_desc,species,functional_group
+1,Cattle - Cows (local),Cattle,Lactating cows
+2,Cattle - Cows (improved),Cattle,Lactating cows
+3,Cattle - Cows (high productive),Cattle,Lactating cows
+4,Cattle - Adult male,Cattle,Bulls
+5,Cattle - Steers/heifers,Cattle,Growing cattle
+6,Cattle - Steers/heifers (improved),Cattle,Growing cattle
+7,Cattle - Calves,Cattle,Growing cattle
+8,Cattle - Calves (improved),Cattle,Growing cattle
+9,Buffalo - Cows,Buffalo,Lactating cows
+10,Buffalo - Adult male,Buffalo,Bulls
+11,Buffalo - Steers/heifers,Buffalo,Growing cattle
+12,Buffalo - Calves,Buffalo,Growing cattle
+13,Sheep - Ewes,Sheep,Breeding females
+14,Sheep - Breeding Rams,Sheep,Breeding males
+15,Sheep - Fattening Rams,Sheep,Fattening males
+16,Sheep - Lambs,Sheep,Young
+17,Goats - Does,Goats,Breeding females
+18,Goats - Breeding Bucks,Goats,Breeding males
+19,Goats - Fattening Bucks,Goats,Fattening males
+20,Goats - Kids,Goats,Young
+21,Pigs - lactating/pregnant sows,Pigs,Breeding females
+22,Pigs - dry sows/boars,Pigs,Breeding males
+23,Pigs - growers,Pigs,Growing

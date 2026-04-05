@@ -1,0 +1,7 @@
+CLEANED_Report.pdf
+CLEANED_Report.qmd
+DEVELOPMENT_LOG.md
+DEVELOPMENT_LOG.html
+output/
+.DS_Store
+*.Rhistory
